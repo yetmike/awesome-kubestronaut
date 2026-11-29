@@ -186,6 +186,7 @@ Kubernetes is the de facto standard for container orchestration, and earning a K
 - [Free test](https://yetmike.com/tests/kcsa1)
 - [flashkube.dev/kcsa](https://flashkube.dev/kcsa) - multiple-choice practice dealt by the exam blueprint, with spaced-repetition review; free 10-card demo, no account (full cartridge paid)
 - [Testimea KCSA practice exam](https://testimea.com/product/kubernetes-and-cloud-native-security-associate-kcsa-certification-practise-exam/) - practice exam with a free sample quiz and a $1 one-sitting trial (full access is a one-time purchase)
+- [BytePatterns KCSA practice exam](https://bytepatterns.com/certifications/kubernetes-cloud-native-security-associate) - free full-length timed practice exam (60 questions) with every answer option explained; further exams are paid one-time packs
 
 ### Documentation, Tips and Tricks
  - [Cloud Native Security (the 4C's)](https://kubernetes.io/docs/concepts/security/cloud-native-security/) - the mental model the whole exam is built on
