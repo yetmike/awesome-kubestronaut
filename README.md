@@ -138,6 +138,7 @@ Kubernetes is the de facto standard for container orchestration, and earning a K
 - [Cloud & SRE Exam Arena (KCNA Track)](https://fabianimv.github.io/exam-arena/) - Free open-source interactive exam simulator covering Kubernetes Fundamentals, Container Orchestration, Cloud Native Architecture, and Observability with per-option diagnostic rationales and SVG diagrams (no signup required).
 - [ExamCrest KCNA free questions](https://examcrest.com/exam/cncf-kcna/free-questions?utm_source=github&utm_campaign=kubestronaut-kcna) - multiple-choice sample questions, each tagged to a domain of the current four-domain curriculum, with every option explained; free, no account (full mock tests paid)
 - [BytePatterns KCNA practice exam](https://bytepatterns.com/certifications/kubernetes-cloud-native-associate) - free full-length timed practice exam (60 questions) with every answer option explained; further exams are paid one-time packs
+- [CertMaster (考证匠) KCNA](https://cert.jracademy.ai/certifications/lf-kcna/) - multiple-choice practice questions in English with Chinese explanations, for Chinese-speaking candidates; free trial with no account (full question bank paid)
 
 ### Documentation, Tips and Tricks
  - [Kubernetes Overview](https://kubernetes.io/docs/concepts/overview/)
