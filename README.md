@@ -42,6 +42,7 @@ Kubernetes is the de facto standard for container orchestration, and earning a K
 - [killer.sh/cka](https://killer.sh/cka) mock exam
 - [killercoda.com/cka](https://killercoda.com/cka) labs
 - [flashkube.dev/cka](https://flashkube.dev/cka) - practice questions dealt by the exam blueprint, plus multi-step tasks graded on a simulated cluster's state rather than the exact command; free 10-card demo, no account (full cartridge paid)
+- [oncallready.dev CKA drilling](https://oncallready.dev/learn/cka-exam-drilling/) - exam-shaped kubectl tasks on a simulated cluster, graded on the cluster's state rather than the exact command; all lessons and the first lab of each chapter free, the other labs and the timed mock exams paid
 
 ### Documentation, Tips and Tricks
  * [Kubernetes Cheat Sheet](https://kubernetes.io/docs/reference/kubectl/cheatsheet/)
@@ -97,6 +98,7 @@ Kubernetes is the de facto standard for container orchestration, and earning a K
 - [killer.sh/cks](https://killer.sh/cks)
 - [killercoda.com/killer-shell-cks](https://killercoda.com/killer-shell-cks) labs
 - [flashkube.dev/cks](https://flashkube.dev/cks) - practice questions dealt by the exam blueprint, plus multi-step tasks graded on a simulated cluster's state rather than the exact command; free 10-card demo, no account (full cartridge paid)
+- [oncallready.dev CKS chapter](https://oncallready.dev/learn/kubernetes-security-cks/) - audit logs, encryption at rest, admission policies and Falco on a simulated cluster; all lessons and the first lab free, the other labs and exam tasks paid
 
 ### Documentation, Tips and Tricks
  * [Kubernetes Cheat Sheet](https://kubernetes.io/docs/reference/kubectl/cheatsheet/)
